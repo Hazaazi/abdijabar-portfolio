@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Abdijabar | Personal Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <header>
+      <div class="logo">
+        <h1>AA</h1>
+        <span>Abdijabar</span>
+      </div>
+
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Hello, I'm</h2>
+
+        <h1>Abdijabar Abdalla Haji Ali</h1>
+
+        <h3>Computer Engineering Student</h3>
+
+        <p>
+          Passionate about technology, software development, and artificial
+          intelligence. I love building solutions and learning new skills to
+          create a better future.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn"> View My Projects </a>
+
+          <a
+            href="documents/Abdijabar-CV.pdf"
+            class="btn secondary-btn"
+            download
+          >
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Abdijabar Abdalla" />
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>About Me</h2>
+
+        <p>
+          I am a Computer Engineering student at Atılım University. My interests
+          include software development, artificial intelligence, and problem
+          solving. I am always eager to learn, build projects, and explore new
+          technologies in the tech world.
+        </p>
+      </div>
+
+      <div class="about-info">
+        <div class="info-item">
+          <h3>Education</h3>
+          <p>Atılım University</p>
+        </div>
+
+        <div class="info-item">
+          <h3>Location</h3>
+          <p>Ankara, Turkey</p>
+        </div>
+
+        <div class="info-item">
+          <h3>Email</h3>
+          <p>Hazaani002@gmail.com</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+      <div class="skills-heading">
+        <h2>My Skills</h2>
+        <p>Technologies and tools I work with:</p>
+      </div>
+
+      <div class="skills-container">
+        <div class="skill-card"><h3>HTML</h3></div>
+        <div class="skill-card"><h3>CSS</h3></div>
+        <div class="skill-card"><h3>JavaScript</h3></div>
+        <div class="skill-card"><h3>C++</h3></div>
+        <div class="skill-card"><h3>Python</h3></div>
+        <div class="skill-card"><h3>Git</h3></div>
+        <div class="skill-card"><h3>Problem Solving</h3></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+      <div class="projects-heading">
+        <h2>My Projects</h2>
+        <p>Some of my recent work:</p>
+      </div>
+
+      <div class="projects-container">
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+          <img src="images/project1.jpg" alt="Personal Portfolio Website" />
+
+          <div class="project-info">
+            <h3>Personal Portfolio Website</h3>
+            <p>A personal portfolio website built using HTML and CSS.</p>
+            <a href="#contact">View Project →</a>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+          <img src="images/project2.jpg" alt="AI Study Assistant" />
+
+          <div class="project-info">
+            <h3>AI Study Assistant</h3>
+            <p>
+              A concept for an intelligent assistant designed to help students
+              study.
+            </p>
+            <a href="#contact">View Project →</a>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+          <img src="images/project3.jpg" alt="GTA VI Clips Hub" />
+
+          <div class="project-info">
+            <h3>GTA VI Clips Hub</h3>
+            <p>A gaming content project featuring GTA VI clips and videos.</p>
+            <a href="#contact">View Project →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+      <div class="contact-heading">
+        <h2>Contact Me</h2>
+        <p>
+          Have a question or want to work together? Feel free to contact me!
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+
+          <p>Email: Hazaani002@gmail.com</p>
+          <p>Location: Ankara, Turkey</p>
+          <p>LinkedIn: <a href="#">My LinkedIn</a></p>
+          <p>GitHub: <a href="#">My GitHub</a></p>
+        </div>
+
+        <form class="contact-form" id="whatsapp-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+
+          <input type="email" id="email" placeholder="Your Email" required />
+
+          <input type="text" id="subject" placeholder="Subject" required />
+
+          <textarea
+            id="message"
+            placeholder="Your Message"
+            rows="5"
+            required
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+      <p>© 2026 Abdijabar Abdalla Haji Ali. All Rights Reserved.</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
